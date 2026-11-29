@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-29T06:52:11Z",
+  "updatedAt": "2026-11-29T20:17:37Z",
   "generator": "youtube-api + yt-dlp(shorts)",
-  "total": 3252,
+  "total": 3257,
   "counts": {
-    "shorts": 1167,
+    "shorts": 1172,
     "sp_original": 21,
     "fancam_fan": 39,
     "fancam_fromis91": 807,
@@ -810,6 +810,15 @@
       "delta": {
         "unsorted": 3,
         "shorts": 3
+      }
+    },
+    {
+      "timestamp": "2026-11-29T20:17:37Z",
+      "total": 3257,
+      "added": 5,
+      "delta": {
+        "unsorted": 1,
+        "shorts": 4
       }
     }
   ]

@@ -1,12 +1,94 @@
 {
   "videos": [
     {
+      "id": "yt:ASETKlUNTAM",
+      "videoId": "ASETKlUNTAM",
+      "title": "꽃빵 하나에 이렇게 좋아하면 다 사주고 싶어지는 송하영 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-11-29T20:17:37Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:YSfBoEz8r2A",
+      "videoId": "YSfBoEz8r2A",
+      "title": "6년 룸메 박지원 앞에서 깨벗고 다녔던 송하영 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-11-29T20:17:37Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:9dYsnJODwFo",
+      "videoId": "9dYsnJODwFo",
+      "title": "이얼굴이 어떻게 30살 확신의 07년생 상 송하영 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-11-29T20:17:37Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:SN4_7ui7vZs",
+      "videoId": "SN4_7ui7vZs",
+      "title": "심각하게 이쁘다 #프로미스나인 #이나경",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-11-29T20:17:37Z",
+      "members": [
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:JV37xEdcjYY",
+      "videoId": "JV37xEdcjYY",
+      "title": "아 나 조금만 먹으려고 했는데~",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": "2026-11-29T07:00:24Z",
+      "addedAt": "2026-11-29T20:16:18Z",
+      "members": [
+        "all"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
       "id": "yt:IYayqhdCCsM",
       "videoId": "IYayqhdCCsM",
       "title": "입술 앙 다물고 하투하 지우 따라잡는 송하영 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-11-29T05:00:23Z",
       "addedAt": "2026-11-29T06:52:11Z",
       "members": [
         "chaeyoung",
@@ -24,7 +106,7 @@
       "title": "아이찡 따라하다가 NEON까지 접수한 노랑즈 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-11-29T01:28:37Z",
       "addedAt": "2026-11-29T06:52:11Z",
       "members": [
         "chaeyoung",
@@ -42,7 +124,7 @@
       "title": "프로게이머 꿈꿨다는 이나경 롤 실력 보니 납득됨 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-11-28T22:03:15Z",
       "addedAt": "2026-11-29T06:52:11Z",
       "members": [
         "chaeyoung",
@@ -10503,7 +10585,8 @@
         "all"
       ],
       "duration": "PT9S",
-      "source": "youtube"
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:zz6Ay5bzp-s",
@@ -10517,7 +10600,8 @@
         "all"
       ],
       "duration": "PT1M16S",
-      "source": "youtube"
+      "source": "youtube",
+      "short": false
     },
     {
       "id": "yt:XzAwsXl1f9A",
@@ -10573,7 +10657,8 @@
         "chaeyoung"
       ],
       "duration": "PT2M50S",
-      "source": "youtube"
+      "source": "youtube",
+      "short": false
     },
     {
       "id": "yt:ZcTvCkAjooU",
@@ -10601,7 +10686,8 @@
         "all"
       ],
       "duration": "PT21S",
-      "source": "youtube"
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:0pDyLs8qOO4",
@@ -10629,7 +10715,8 @@
         "chaeyoung"
       ],
       "duration": "PT42S",
-      "source": "youtube"
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:rpxo0--x7F8",
@@ -10643,7 +10730,8 @@
         "chaeyoung"
       ],
       "duration": "PT1M46S",
-      "source": "youtube"
+      "source": "youtube",
+      "short": false
     },
     {
       "id": "yt:FOMYihdmFtw",
