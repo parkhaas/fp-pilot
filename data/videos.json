@@ -1,12 +1,176 @@
 {
   "videos": [
     {
+      "id": "yt:oVZaDoZeZdQ",
+      "videoId": "oVZaDoZeZdQ",
+      "title": "AI에 밀릴까봐 재취업한 박지원의 최후 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-01T01:39:20Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:YhXCVR2PwxA",
+      "videoId": "YhXCVR2PwxA",
+      "title": "먹고싶은건 먹는다던 이채영의 다이어트 현실 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-01T01:39:20Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:b3XcdFoj52s",
+      "videoId": "b3XcdFoj52s",
+      "title": "청담동 집값 검색했다가 평생 일하게 생긴 박지원 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-01T01:39:20Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:fVqI_jJJKF0",
+      "videoId": "fVqI_jJJKF0",
+      "title": "잘자 안하면 삐지는 6년 룸메 노랑즈 근데.. #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-01T01:39:20Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:c5QCCelpv_4",
+      "videoId": "c5QCCelpv_4",
+      "title": "숙소 규칙 만들랬더니 언니 권력 쓰는 송하영 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-01T01:39:20Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:A6yNwtHFT4I",
+      "videoId": "A6yNwtHFT4I",
+      "title": "[미방] 기여브넹 광고 비하인드",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": "2026-11-30T09:00:20Z",
+      "addedAt": "2026-12-01T01:38:00Z",
+      "members": [
+        "all"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:l5WVXVvNiGQ",
+      "videoId": "l5WVXVvNiGQ",
+      "title": "찐친 앞에서 PPL",
+      "category": "k18_work",
+      "channelTitle": "IBK기업은행",
+      "publishedAt": "2026-11-30T09:00:09Z",
+      "addedAt": "2026-12-01T01:38:00Z",
+      "members": [
+        "jiwon"
+      ],
+      "duration": "PT23S",
+      "source": "youtube",
+      "short": true
+    },
+    {
+      "id": "yt:CbpmwSy9-Oo",
+      "videoId": "CbpmwSy9-Oo",
+      "title": "가슴이 따뜻한 이야기",
+      "category": "k18_work",
+      "channelTitle": "IBK기업은행",
+      "publishedAt": "2026-11-23T09:00:12Z",
+      "addedAt": "2026-12-01T01:38:00Z",
+      "members": [
+        "jiwon"
+      ],
+      "duration": "PT51S",
+      "source": "youtube",
+      "short": true
+    },
+    {
+      "id": "yt:hMq5jLXsyhA",
+      "videoId": "hMq5jLXsyhA",
+      "title": "?? 카드로 노후 준비까지",
+      "category": "k18_work",
+      "channelTitle": "IBK기업은행",
+      "publishedAt": "2026-11-23T05:00:10Z",
+      "addedAt": "2026-12-01T01:38:00Z",
+      "members": [
+        "jiwon"
+      ],
+      "duration": "PT38S",
+      "source": "youtube",
+      "short": true
+    },
+    {
+      "id": "yt:cPlxl-hxAyw",
+      "videoId": "cPlxl-hxAyw",
+      "title": "박지원 나사카 퍼포먼스",
+      "category": "k18_work",
+      "channelTitle": "IBK기업은행",
+      "publishedAt": "2026-11-04T09:00:20Z",
+      "addedAt": "2026-12-01T01:38:00Z",
+      "members": [
+        "jiwon"
+      ],
+      "duration": "PT18S",
+      "source": "youtube",
+      "short": true
+    },
+    {
       "id": "yt:wYN7p_LSmRE",
       "videoId": "wYN7p_LSmRE",
       "title": "수타면 돌리라니까 골반을 돌리는 이채영 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-11-30T05:02:13Z",
       "addedAt": "2026-11-30T07:36:46Z",
       "members": [
         "chaeyoung",
@@ -24,7 +188,7 @@
       "title": "밥 먹을때마다 아기 취급받는 맏언니 송하영 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-11-30T01:35:01Z",
       "addedAt": "2026-11-30T07:36:46Z",
       "members": [
         "chaeyoung",
@@ -42,7 +206,7 @@
       "title": "대상혁 vs 대나꼬 예상못한 유일한 공통점 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-11-29T22:03:14Z",
       "addedAt": "2026-11-30T07:36:46Z",
       "members": [
         "chaeyoung",
@@ -10919,7 +11083,8 @@
         "all"
       ],
       "duration": "PT1M5S",
-      "source": "youtube"
+      "source": "youtube",
+      "short": false
     },
     {
       "id": "yt:fh9dDOEP0AM",
@@ -10933,7 +11098,8 @@
         "hayoung"
       ],
       "duration": "PT19S",
-      "source": "youtube"
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:PHlcj2whFzA",
