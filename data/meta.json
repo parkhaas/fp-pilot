@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-02T10:35:24Z",
+  "updatedAt": "2026-12-03T14:54:27Z",
   "generator": "youtube-api + yt-dlp(shorts)",
-  "total": 3280,
+  "total": 3290,
   "counts": {
-    "shorts": 1190,
+    "shorts": 1199,
+    "unsorted": 12,
     "workdol": 42,
     "k18_work": 11,
     "sp_original": 21,
     "fancam_fan": 39,
     "fancam_fromis91": 807,
     "k18_play": 5,
-    "unsorted": 11,
     "bangpan": 7,
     "sp_vlog": 10,
     "sp_game": 4,
@@ -847,6 +847,17 @@
         "workdol": 1,
         "k18_play": 1,
         "shorts": 8
+      }
+    },
+    {
+      "timestamp": "2026-12-03T14:54:27Z",
+      "total": 3290,
+      "added": 10,
+      "delta": {
+        "k18_play": 1,
+        "unsorted": 1,
+        "k18_work": 1,
+        "shorts": 7
       }
     }
   ]
