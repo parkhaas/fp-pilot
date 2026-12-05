@@ -1,12 +1,80 @@
 {
   "videos": [
     {
+      "id": "yt:fk1rKIA9oZg",
+      "videoId": "fk1rKIA9oZg",
+      "title": "품위유지비로 아빠 통장 털어가는 퀸나경 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-05T20:14:17Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:IwMFnYupUWQ",
+      "videoId": "IwMFnYupUWQ",
+      "title": "송하영 놀렸으면 3초만에 주워담아야함 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-05T20:14:17Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:L4ZB39cfFX0",
+      "videoId": "L4ZB39cfFX0",
+      "title": "무대위에서 사고쳐도 표정한번 안찡그리는 송하영 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-05T20:14:17Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:KVdkI-GfSUA",
+      "videoId": "KVdkI-GfSUA",
+      "title": "땡큐넥스트",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": "2026-12-05T09:00:38Z",
+      "addedAt": "2026-12-05T20:13:05Z",
+      "members": [
+        "all"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
       "id": "yt:a7bhwQiJMCU",
       "videoId": "a7bhwQiJMCU",
       "title": "몰카도 잡아내는 이나경이 딱 하나 놓친 카메라 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-12-05T05:02:35Z",
       "addedAt": "2026-12-05T07:08:41Z",
       "members": [
         "chaeyoung",
@@ -24,7 +92,7 @@
       "title": "절대 양보하지 않는 프로미스나인 리허설 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-12-05T01:34:00Z",
       "addedAt": "2026-12-05T07:08:41Z",
       "members": [
         "chaeyoung",
@@ -42,7 +110,7 @@
       "title": "구마유시랑 라이벌이라더니 혼자 과몰입한 이채영 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-12-04T22:00:34Z",
       "addedAt": "2026-12-05T07:08:41Z",
       "members": [
         "chaeyoung",
@@ -60,7 +128,7 @@
       "title": "CG입히기 전부터 게임 캐릭터같은 이나경 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-12-04T15:26:35Z",
       "addedAt": "2026-12-05T07:08:41Z",
       "members": [
         "chaeyoung",
@@ -11968,7 +12036,8 @@
         "all"
       ],
       "duration": "PT13S",
-      "source": "youtube"
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:vPpGjt6LPzg",

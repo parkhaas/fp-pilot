@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-05T07:08:41Z",
+  "updatedAt": "2026-12-05T20:14:17Z",
   "generator": "youtube-api + yt-dlp(shorts)",
-  "total": 3304,
+  "total": 3308,
   "counts": {
-    "shorts": 1213,
+    "shorts": 1217,
     "unsorted": 12,
     "workdol": 42,
     "k18_work": 11,
@@ -876,6 +876,15 @@
       "delta": {
         "unsorted": 3,
         "shorts": 4
+      }
+    },
+    {
+      "timestamp": "2026-12-05T20:14:17Z",
+      "total": 3308,
+      "added": 4,
+      "delta": {
+        "unsorted": 1,
+        "shorts": 3
       }
     }
   ]
