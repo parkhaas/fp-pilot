@@ -1,12 +1,81 @@
 {
   "videos": [
     {
+      "id": "yt:scwPay2yKdE",
+      "videoId": "scwPay2yKdE",
+      "title": "잊으려해도 몸이 기억하는 박지원의 JYP 그루브 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-06T06:57:29Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:3Q96pt0X3mc",
+      "videoId": "3Q96pt0X3mc",
+      "title": "음향사고 정도는 쌩라이브로 뚫어버리는 프로미스나인 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-06T06:57:29Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:BZVuYpNzzy0",
+      "videoId": "BZVuYpNzzy0",
+      "title": "20년동안 라면 맛을 모르고 살았던 박지원 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-06T06:57:29Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:AnGz3zTYNZY",
+      "videoId": "AnGz3zTYNZY",
+      "title": "261122 프로미스나인 홍콩콘서트 'BLUE_HEART' 박지원 CAM",
+      "category": "fancam_fromis91",
+      "channelTitle": "프로미스9.1",
+      "publishedAt": "2026-12-06T06:21:11Z",
+      "addedAt": "2026-12-06T06:56:13Z",
+      "members": [
+        "jiwon"
+      ],
+      "duration": "PT2M35S",
+      "source": "youtube",
+      "short": false
+    },
+    {
       "id": "yt:fk1rKIA9oZg",
       "videoId": "fk1rKIA9oZg",
       "title": "품위유지비로 아빠 통장 털어가는 퀸나경 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-12-05T15:28:12Z",
       "addedAt": "2026-12-05T20:14:17Z",
       "members": [
         "chaeyoung",
@@ -24,7 +93,7 @@
       "title": "송하영 놀렸으면 3초만에 주워담아야함 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-12-05T11:59:16Z",
       "addedAt": "2026-12-05T20:14:17Z",
       "members": [
         "chaeyoung",
@@ -42,7 +111,7 @@
       "title": "무대위에서 사고쳐도 표정한번 안찡그리는 송하영 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-12-05T08:35:28Z",
       "addedAt": "2026-12-05T20:14:17Z",
       "members": [
         "chaeyoung",
@@ -12065,7 +12134,8 @@
         "all"
       ],
       "duration": "PT34S",
-      "source": "youtube"
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:sjnVYbqYZP4",
