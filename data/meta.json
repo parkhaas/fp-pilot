@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-06T06:57:29Z",
+  "updatedAt": "2026-12-06T20:14:49Z",
   "generator": "youtube-api + yt-dlp(shorts)",
-  "total": 3312,
+  "total": 3316,
   "counts": {
-    "shorts": 1220,
-    "fancam_fromis91": 808,
+    "shorts": 1223,
+    "fancam_fromis91": 809,
     "unsorted": 12,
     "workdol": 42,
     "k18_work": 11,
@@ -890,6 +890,15 @@
     {
       "timestamp": "2026-12-06T06:57:29Z",
       "total": 3312,
+      "added": 4,
+      "delta": {
+        "fancam_fromis91": 1,
+        "shorts": 3
+      }
+    },
+    {
+      "timestamp": "2026-12-06T20:14:49Z",
+      "total": 3316,
       "added": 4,
       "delta": {
         "fancam_fromis91": 1,
