@@ -1,12 +1,66 @@
 {
   "videos": [
     {
+      "id": "yt:YUJMJBgLz9k",
+      "videoId": "YUJMJBgLz9k",
+      "title": "애교력만렙 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-07T07:31:24Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:1hwDH6L5EuU",
+      "videoId": "1hwDH6L5EuU",
+      "title": "썩은플러팅 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-07T07:31:24Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:6A5p3axZTI0",
+      "videoId": "6A5p3axZTI0",
+      "title": "웃참반칙 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-07T07:31:24Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
       "id": "yt:IcEdw2yR2JY",
       "videoId": "IcEdw2yR2JY",
       "title": "타코집도 헌팅포차로 만들어버리는 연프 중독 이채영 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-12-06T15:26:13Z",
       "addedAt": "2026-12-06T20:14:49Z",
       "members": [
         "chaeyoung",
@@ -24,7 +78,7 @@
       "title": "으른 컨셉인데 자꾸 애 취급 당해서 곤란한 백지헌 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-12-06T11:55:11Z",
       "addedAt": "2026-12-06T20:14:49Z",
       "members": [
         "chaeyoung",
@@ -42,7 +96,7 @@
       "title": "거의 남친이 4명급 백지헌 단속하는 언니멤버들 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-12-06T08:26:10Z",
       "addedAt": "2026-12-06T20:14:49Z",
       "members": [
         "chaeyoung",
@@ -12261,7 +12315,8 @@
         "hayoung"
       ],
       "duration": "PT22S",
-      "source": "youtube"
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:xEDc5_I3k1A",
@@ -12275,7 +12330,8 @@
         "hayoung"
       ],
       "duration": "PT13S",
-      "source": "youtube"
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:lRftwFt2-w4",
