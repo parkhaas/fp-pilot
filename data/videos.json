@@ -1,12 +1,84 @@
 {
   "videos": [
     {
+      "id": "yt:qMrkMTbttfU",
+      "videoId": "qMrkMTbttfU",
+      "title": "욕안해여 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-10T02:46:27Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:1ouyqhXy6mQ",
+      "videoId": "1ouyqhXy6mQ",
+      "title": "요란하겠어 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-10T02:46:27Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:2p4n-a5S8rg",
+      "videoId": "2p4n-a5S8rg",
+      "title": "아이돌기싸움 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-10T02:46:27Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:CFAPLA6qRhw",
+      "videoId": "CFAPLA6qRhw",
+      "title": "너무많이앎 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-10T02:46:27Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
       "id": "yt:hDvWmK4iL68",
       "videoId": "hDvWmK4iL68",
       "title": "하냥몰이 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-12-09T08:30:03Z",
       "addedAt": "2026-12-09T10:48:01Z",
       "members": [
         "chaeyoung",
@@ -24,7 +96,7 @@
       "title": "패션근육 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-12-09T05:02:29Z",
       "addedAt": "2026-12-09T10:48:01Z",
       "members": [
         "chaeyoung",
@@ -43,7 +115,7 @@
       "title": "없는복근찾기 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-12-09T01:29:11Z",
       "addedAt": "2026-12-09T10:48:01Z",
       "members": [
         "chaeyoung",
@@ -58,7 +130,7 @@
     {
       "id": "yt:RjoRkLrn4E0",
       "videoId": "RjoRkLrn4E0",
-      "title": "[EN/JP] 철거 현장에서 만난 일잘러 VS 예능캐 🛠️ㅣ아정당 인테리어 알바 | 워크돌 | 프로미스나인 지원, 나경",
+      "title": "[EN/JP] 금융치료 확실한 시급 3만원 공사장 알바의 실체 💸ㅣ아정당 인테리어 알바 | 워크돌 | 프로미스나인 지원, 나경",
       "category": "workdol",
       "channelTitle": "워크맨-Workman",
       "publishedAt": "2026-12-09T10:00:36Z",
@@ -82,7 +154,8 @@
         "hayoung"
       ],
       "duration": "PT34S",
-      "source": "youtube"
+      "source": "youtube",
+      "short": false
     },
     {
       "id": "yt:Nt4bq2E3YdQ",
