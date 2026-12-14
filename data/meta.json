@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-13T04:12:54Z",
+  "updatedAt": "2026-12-14T03:37:15Z",
   "generator": "youtube-api + yt-dlp(shorts)",
-  "total": 3377,
+  "total": 3383,
   "counts": {
-    "shorts": 1275,
+    "shorts": 1281,
     "fancam_fromis91": 813,
     "bangpan": 9,
     "sp_corp": 5,
@@ -32,14 +32,6 @@
     "sp_jiwon": 5
   },
   "history": [
-    {
-      "timestamp": "2026-10-10T05:22:56Z",
-      "total": 1587,
-      "added": 1,
-      "delta": {
-        "bangpan": 1
-      }
-    },
     {
       "timestamp": "2026-10-10T17:13:14Z",
       "total": 1591,
@@ -917,6 +909,15 @@
       "added": 7,
       "delta": {
         "bangpan": 3,
+        "shorts": 4
+      }
+    },
+    {
+      "timestamp": "2026-12-14T03:37:15Z",
+      "total": 3383,
+      "added": 6,
+      "delta": {
+        "bangpan": 2,
         "shorts": 4
       }
     }
