@@ -23,9 +23,11 @@ const sharp = require("sharp");
 const { hidePointers, isPointerOnly } = require("./lib/pointers");
 const { mergeMusicShows } = require("./lib/music-shows");
 const { videoFancams } = require("./lib/video-fancams");
+const { parseSchedule, parseSetlists, matchFancams, concertCards } = require("./lib/concerts");
 const { logoGallery, albumCards, parseAlbumTable, mvCards, activityCards, galleryTables } = require("./lib/group-cards");
 
 const ROOT = __dirname;
+const CONCERT_SLUG = "콘서트"; // 콘서트 모아보기 페이지 (build.js 가 만든다, docs.json 에는 없음)
 const SRC = path.join(ROOT, "source");
 const REPO = path.resolve(ROOT, "..", "..");
 const OUT = path.join(REPO, "data", "discography");
@@ -839,6 +841,9 @@ function pruneImageLeftovers(html) {
     LINKS.docs[norm(d.title)] = target;
     LINKS.docs[norm(d.title.replace(/^프로미스나인[/]/, ""))] = target;
   }
+  // 그룹소개의 "자세한 내용은 프로미스나인/공연 및 행사" → 콘서트 모아보기
+  LINKS.docs[norm("프로미스나인/공연 및 행사")] = CONCERT_SLUG;
+  LINKS.docs[norm("공연 및 행사")] = CONCERT_SLUG;
   for (const a of albums) {
     a.id = `${a.releaseDate || "undated"}-${slugify(a.title)}`;
     LINKS.albums[norm(a.title)] = a.id;
@@ -929,6 +934,15 @@ function pruneImageLeftovers(html) {
   fs.mkdirSync(path.join(OUT, "docs"), { recursive: true });
   const SKIP = new Set(["둘러보기", "역대 프로필 사진", "각주"]);
   const docsMeta = [];
+  const concerts = [];
+  // 직캠 원본(영상 아카이브)과 멤버 이름: 콘서트 문서마다 다시 읽지 않게 한 번만
+  let camCache = null;
+  const camSource = () =>
+    camCache ||
+    (camCache = {
+      videos: JSON.parse(fs.readFileSync(path.join(REPO, "data", "videos.json"), "utf8")).videos,
+      memberName: Object.fromEntries(JSON.parse(fs.readFileSync(path.join(REPO, "data", "members.json"), "utf8")).members.map((m) => [m.id, m.name])),
+    });
 
   // 멤버 프로필 사진: 480px WebP 로 저장 (source/profiles.json 은 node fetch-profiles.js 가 만든다)
   const profilesFile = path.join(SRC, "profiles.json");
@@ -1067,8 +1081,45 @@ function pruneImageLeftovers(html) {
       }
     }
     const shown = d.title.replace(/\(프로미스나인\)$/, "").replace(/^프로미스나인\//, "프로미스나인 ");
+    // 콘서트: 세트리스트 표를 [회차별 셋리스트 + 곡마다 직캠] 카드로 바꾸고, 모아보기 페이지용으로 모아 둔다
+    if (d.kind === "concert") {
+      const raw = fs.readFileSync(file, "utf8").replace(/\r\n/g, "\n");
+      const sched = parseSchedule(raw, d.year);
+      const legs = parseSetlists(raw, sched);
+      const { videos, memberName } = camSource();
+      const cardsHtml = concertCards(sched, legs, matchFancams(videos, memberName, sched, legs));
+      const sec = { id: "세트리스트", title: "세트리스트 · 직캠", html: cardsHtml };
+      const i = sections.findIndex((x) => x.title === "세트리스트");
+      if (i >= 0) sections[i] = sec;
+      else sections.unshift(sec);
+      concerts.push({ slug: d.slug, title: shown, dates: sched.map((x) => x.date), html: cardsHtml });
+    }
     fs.writeFileSync(path.join(OUT, "docs", d.slug + ".json"), JSON.stringify({ slug: d.slug, title: shown, kind: d.kind, label: d.label, layout: d.layout || undefined, updated: dd.updated, profile: profilePath[d.slug] || undefined, info: buildInfo(d.slug, infoAll[d.slug], signFiles), source: { title: d.title, url }, summary, sections, hidden: hidden.length ? hidden : undefined }) + "\n", "utf8");
     docsMeta.push({ slug: d.slug, title: shown, kind: d.kind, label: d.label, layout: d.layout || undefined, nolist: d.nolist || undefined });
+  }
+
+  // 콘서트 모아보기: 투어마다 소절 하나 (최신 투어가 위). 그룹소개의 "자세한 내용은 프로미스나인/공연 및 행사" 링크가 여기로 온다.
+  if (concerts.length) {
+    concerts.sort((a, b) => (b.dates[0] || "").localeCompare(a.dates[0] || ""));
+    const period = (ds) => (ds.length ? `${ds[0].replace(/-/g, ".")} – ${ds[ds.length - 1].replace(/-/g, ".")}` : "");
+    const sections = concerts.map((c) => ({
+      id: c.slug,
+      title: c.title,
+      html: `<p class="dg-concert-tour"><span>${escHtml(period(c.dates))}</span><a class="dg-more" href="${docHrefFor(c.slug)}" data-doc="${escHtml(c.slug)}">공연 문서</a></p>` + c.html,
+    }));
+    const page = {
+      slug: CONCERT_SLUG,
+      title: "콘서트",
+      kind: "guide",
+      label: "셋리스트 · 직캠",
+      layout: "cards",
+      updated: new Date().toISOString().slice(0, 10),
+      source: { title: "프로미스나인/공연 및 행사", url: "https://namu.wiki/w/" + encodeURIComponent("프로미스나인/공연 및 행사").replace(/%2F/g, "/") },
+      summary: "<p>단독 콘서트의 회차별 셋리스트와, 팬 채널이 올린 직캠을 곡마다 모았습니다. 셋리스트는 나무위키 각 공연 문서, 직캠은 이 사이트의 영상 아카이브에서 가져옵니다.</p>",
+      sections,
+    };
+    fs.writeFileSync(path.join(OUT, "docs", CONCERT_SLUG + ".json"), JSON.stringify(page) + "\n", "utf8");
+    docsMeta.push({ slug: CONCERT_SLUG, title: page.title, kind: page.kind, label: page.label, layout: page.layout, nolist: true });
   }
 
   const idx = {

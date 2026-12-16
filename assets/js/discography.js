@@ -172,7 +172,7 @@
           // 숨겨 둔 안내 주석(<!-- hidden:pointer … -->)뿐인 조각은 빈 카드가 되므로 주석을 먼저 걷어 내고 판단한다
           const body = (m ? m[2] : c).replace(/<!--[\s\S]*?-->/g, "");
           if (!body.replace(/<[^>]*>/g, "").trim() && !/<(img|table|a )/.test(body)) return null;
-          const wide = /dg-rows|<table|dg-members|dg-logo-grid|dg-albums|dg-stages|dg-mvs|dg-events|dg-linkcards/.test(body);
+          const wide = /dg-rows|<table|dg-members|dg-logo-grid|dg-albums|dg-stages|dg-concerts|dg-mvs|dg-events|dg-linkcards/.test(body);
           const long = !wide && body.replace(/<[^>]*>/g, "").length > 2200; // 아주 긴 글: 한 줄을 다 쓰고 본문을 2단으로
           return { m, body, wide, long, solo: false, lead: !m };
         })

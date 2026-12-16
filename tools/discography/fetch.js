@@ -46,6 +46,7 @@ async function getHtml(key, urlPath) {
   if ((mdOnly || !refresh) && fs.existsSync(file)) return { html: fs.readFileSync(file, "utf8"), cached: true };
   if (mdOnly) throw new Error(`캐시 없음: ${key}`);
   const res = await fetch(new URL(urlPath, ORIGIN).href, { headers: { "User-Agent": UA, "Accept-Language": "ko" } });
+  if (res.status === 403) throw new Error(`HTTP 403 ${urlPath} — 나무위키가 자동 요청을 막았습니다. 브라우저로 열어 .cache/html/${key}.html 로 저장한 뒤 node fetch.js --md-only 로 다시 실행하세요`);
   if (!res.ok) throw new Error(`HTTP ${res.status} ${urlPath}`);
   const html = await res.text();
   fs.mkdirSync(CACHE, { recursive: true });
@@ -109,9 +110,15 @@ function extractDetails(html) {
     const href = "/w/" + encodeURIComponent(d.title).replace(/%2F/g, "/");
     const slug = slugify(d.title);
     const out = path.join(DOCS, slug + ".md");
-    if (!refresh && !mdOnly && fs.existsSync(out)) continue;
+    // saved: 나무위키가 자동 요청을 막아(Cloudflare 403) 브라우저로 직접 저장한 HTML 을 쓰는 문서
+    const saved = d.saved ? path.join(CACHE, d.saved) : "";
+    if (saved && !fs.existsSync(saved)) {
+      console.error(`  문서 ${d.title}: 저장한 HTML 없음 → 브라우저로 ${ORIGIN}${href} 를 열어 .cache/html/${d.saved} 로 저장하세요 (웹페이지, 전체)`);
+      continue;
+    }
+    if (!refresh && !mdOnly && fs.existsSync(out) && !(saved && fs.statSync(saved).mtimeMs > fs.statSync(out).mtimeMs)) continue;
     try {
-      const r = await getHtml("doc-" + slug, href);
+      const r = saved ? { html: fs.readFileSync(saved, "utf8"), cached: true } : await getHtml("doc-" + slug, href);
       fs.writeFileSync(out, convert(r.html, new URL(href, ORIGIN).href, { repeatRowspan: true, keepImages: d.layout === "cards" && !d.noImages, dropImages: !!d.noImages }), "utf8");
       docN++;
       console.log(`  문서 ${d.title} ${r.cached ? "(캐시)" : ""} → source/docs/${slug}.md`);

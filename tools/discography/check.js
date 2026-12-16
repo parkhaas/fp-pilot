@@ -35,7 +35,24 @@ for (const f of walk(OUT)) {
 }
 for (const d of idx.docs || []) if (!fs.existsSync(path.join(OUT, "docs", d.slug + ".json"))) warn(`문서 JSON 없음: ${d.slug}`);
 
+// 콘서트 모아보기: 투어마다 회차 카드, 셋리스트 곡, 붙은 직캠·기타 직캠 수
+const concertFile = path.join(OUT, "docs", "콘서트.json");
+const concertLines = [];
+if (fs.existsSync(concertFile)) {
+  for (const s of JSON.parse(fs.readFileSync(concertFile, "utf8")).sections) {
+    const legs = (s.html.match(/<article class="dg-concert/g) || []).length;
+    const songs = (s.html.match(/<li class="is-song/g) || []).length;
+    const cams = (s.html.match(/dg-stage-btn is-cam/g) || []).length;
+    const other = [...s.html.matchAll(/기타 직캠 (\d+)개/g)].reduce((a, m) => a + +m[1], 0);
+    const noList = (s.html.match(/셋리스트 미등록/g) || []).length;
+    if (!legs) warn(`콘서트 ${s.title}: 회차 카드 없음`);
+    if (!songs && !noList) warn(`콘서트 ${s.title}: 셋리스트 곡이 하나도 없음`);
+    concertLines.push(`  ${s.title}: 회차 묶음 ${legs} · 곡 ${songs} · 직캠 ${cams} · 기타 ${other}${noList ? ` · 셋리스트 미등록 ${noList}` : ""}`);
+  }
+}
+
 console.log(`앨범 ${idx.albums.length}개 점검, 최신 ${idx.albums[0] && idx.albums[0].releaseDate}`);
+if (concertLines.length) console.log(`콘서트 ${concertLines.length}개\n${concertLines.join("\n")}`);
 if (problems.length) {
   console.log(`\n확인할 것 ${problems.length}건`);
   problems.forEach((p) => console.log(" - " + p));

@@ -5,7 +5,8 @@
   "scripts": {
     "fetch": "node fetch.js",
     "build": "node build.js",
-    "check": "node check.js"
+    "check": "node check.js",
+    "test": "node --test"
   },
   "dependencies": {
     "cheerio": "^1.0.0",

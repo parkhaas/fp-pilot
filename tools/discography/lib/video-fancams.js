@@ -70,4 +70,4 @@ function videoFancams(videos, memberName, skipIds) {
   return rows;
 }
 
-module.exports = { videoFancams };
+module.exports = { videoFancams, parseDate };

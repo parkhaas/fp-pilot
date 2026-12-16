@@ -146,7 +146,10 @@ function activityCards(html, members, docHref) {
       const lines = ($(td).html() || "").split(/<br\s*\/?>/).map((x) => txt(x)).filter(Boolean);
       if (lines.length < 2) return;
       const [title, sub, date] = lines.length >= 3 ? lines : [lines[0], "", lines[1]];
-      cards.push(`<article class="dg-event"><h5>${esc(title)}</h5>${sub ? `<p class="dg-event-sub">${esc(sub)}</p>` : ""}<time>${esc(date)}</time></article>`);
+      // 사이트 안 문서가 있는 공연(콘서트 문서)은 제목을 그 문서로 잇는다
+      const inner = $(td).find("a[data-doc]").first();
+      const name = inner.length ? `<a href="${esc(inner.attr("href"))}" data-doc="${esc(inner.attr("data-doc"))}">${esc(title)}</a>` : esc(title);
+      cards.push(`<article class="dg-event${inner.length ? " is-link" : ""}"><h5>${name}</h5>${sub ? `<p class="dg-event-sub">${esc(sub)}</p>` : ""}<time>${esc(date)}</time></article>`);
     });
     if (cards.length) $(t).replaceWith(`<div class="dg-events">${cards.join("")}</div>`);
   });

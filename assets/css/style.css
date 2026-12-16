@@ -1887,6 +1887,43 @@ a.dg-yt:not(.dg-brand-only)::before, a.dg-x:not(.dg-brand-only)::before { margin
 .dg-prose a.dg-stage-btn:hover { background: var(--brand); color: #fff; }
 .dg-stage-note { margin: 0; font-size: 0.76rem; color: var(--text-3); }
 
+/* 콘서트: 회차 묶음 카드 — 셋리스트 + 곡마다 직캠 버튼 (build.js 의 lib/concerts.js 가 만든다) */
+.dg-concert-tour { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 14px !important; font-size: 0.82rem; font-weight: 650; color: var(--text-2); font-variant-numeric: tabular-nums; }
+.dg-concerts { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 16px; align-items: start; margin-bottom: 8px; }
+.dg-concert { display: flex; flex-direction: column; gap: 12px; padding: 16px 16px 14px; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--bg); transition: transform 0.3s var(--ease-out), box-shadow 0.3s ease, border-color 0.2s ease; }
+.dg-concert:hover { transform: translateY(-3px); border-color: var(--border-strong); box-shadow: var(--shadow-md); }
+.dg-concert.has-cam { border-color: color-mix(in srgb, var(--brand) 32%, var(--border)); }
+.dg-concert header { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 4px 10px; }
+.dg-prose .dg-concert h4 { margin: 0; font-family: var(--font-display); font-size: 1.05rem; line-height: 1.3; letter-spacing: -0.03em; word-break: keep-all; }
+.dg-prose .dg-concert header p { margin: 2px 0 0; font-size: 0.78rem; color: var(--text-3); }
+.dg-concert header time { padding: 2px 9px; border-radius: 999px; background: var(--brand-weak); color: var(--brand-strong); font-size: 0.74rem; font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.dg-concert-n { grid-column: 2; justify-self: end; font-size: 0.7rem; font-weight: 700; color: var(--text-3); }
+.dg-prose ol.dg-setlist, .dg-prose ul.dg-setlist { display: grid; gap: 2px; margin: 0; padding: 0; list-style: none; counter-reset: song; }
+.dg-setlist li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 10px; padding: 6px 8px; border-radius: 10px; transition: background-color 0.2s ease; }
+.dg-setlist li.is-song:hover { background: var(--surface-2); }
+ol.dg-setlist li.is-song { counter-increment: song; }
+ol.dg-setlist li.is-song .dg-setlist-t::before { content: counter(song, decimal-leading-zero); margin-right: 8px; font-size: 0.7rem; font-weight: 700; color: var(--text-3); font-variant-numeric: tabular-nums; }
+.dg-setlist-t { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 6px; min-width: 0; }
+.dg-setlist-t b { font-family: var(--font-display); font-size: 0.92rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.3; }
+.dg-setlist-t small { font-size: 0.7rem; color: var(--text-3); }
+.dg-setlist-t small::before { content: "· "; }
+.dg-only { padding: 0 6px; border-radius: 6px; background: var(--surface-2); color: var(--text-2); font-size: 0.66rem; font-style: normal; font-weight: 750; font-variant-numeric: tabular-nums; }
+.dg-only::after { content: "만"; }
+.dg-setlist li.is-break { padding: 8px 8px 2px; font-size: 0.66rem; font-weight: 750; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-3); }
+.dg-setlist li.is-break:first-child { padding-top: 0; }
+.dg-setlist li.is-song:not(.has-cam) b { color: var(--text-2); font-weight: 600; }
+.dg-concert-other { border-top: 1px dashed var(--border); padding-top: 10px; }
+.dg-concert-other summary { cursor: pointer; font-size: 0.78rem; font-weight: 700; color: var(--text-2); transition: color 0.15s ease; }
+.dg-concert-other summary:hover { color: var(--brand-strong); }
+.dg-prose .dg-concert-other ul { display: grid; gap: 4px; margin: 8px 0 0; padding: 0; list-style: none; }
+.dg-prose .dg-concert-other a { display: flex; align-items: baseline; gap: 6px; padding: 4px 6px; border-radius: 8px; background: none; color: var(--text-2); font-size: 0.76rem; font-weight: 600; line-height: 1.35; text-decoration: none; }
+.dg-prose .dg-concert-other a:hover { background: var(--surface-2); color: var(--brand-strong); }
+.dg-concert-other time { flex: none; font-size: 0.7rem; font-weight: 750; color: var(--text-3); font-variant-numeric: tabular-nums; }
+.dg-prose .dg-event.is-link h5 a { color: inherit; text-decoration: none; }
+.dg-prose .dg-event.is-link h5 a::after { content: ""; position: absolute; inset: 0; }
+.dg-event.is-link:hover h5 { color: var(--brand-strong); }
+@media (max-width: 520px) { .dg-concert { padding: 14px 12px 12px; } .dg-setlist li { padding: 6px 4px; } }
+
 
 /* 방송 · OST · 참여 음반 카드 */
 .dg-extra-albums { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 16px; align-items: start; }

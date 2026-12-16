@@ -17,6 +17,31 @@ node check.js        # 곡 수·커버·정렬 점검
 그다음 사이트를 열어 확인하고, 변경분(`data/discography/`, `tools/discography/source/`)을 커밋한다.
 앨범 목록은 발매일 기준 **최신순**으로 자동 정렬되므로 코드를 고칠 필요가 없다.
 
+## 나무위키가 자동 요청을 막을 때 (2026-12 부터)
+
+나무위키가 스크립트 요청을 Cloudflare 로 막아 `fetch.js` 가 `HTTP 403` 을 낸다. 우회하지 말고 **브라우저로 직접 저장**한다.
+
+1. 평소 브라우저로 문서를 연다.
+2. Ctrl+S → 형식 「웹페이지, 전체」 → `tools/discography/.cache/html/` 에 저장한다.
+   - 콘서트 문서는 `docs.json` 의 `saved` 이름대로 (예: `TOMORROW GLOW_.htm`). 크롬 기본 이름이 이것이다.
+   - 그 밖의 문서는 `doc-<slug>.html` (예: `doc-응원법.html`).
+3. `node fetch.js --md-only` → `node build.js` → `node check.js`.
+
+`--md-only` 는 모든 마크다운의 `fetched:` 날짜를 오늘로 바꾸므로, 바뀐 문서만 남기고 나머지는 `git checkout tools/discography/source/` 로 되돌린다.
+
+## 콘서트 (셋리스트 · 직캠)
+
+`docs.json` 의 `kind: "concert"` 문서(LOVE FROM. / FROM NOW. / NOW TOMORROW. / TOMORROW GLOW.)에서 `## 일정`·`## 세트리스트` 표를 읽고(`lib/concerts.js`),
+`data/videos.json` 의 팬 직캠(`fancam_fromis91`·`fancam_fan`·`stage_fancam`)을 **제목의 날짜가 공연 회차와 같은 것**만 골라 곡에 붙인다.
+
+- 곡 찾는 순서: 제목의 따옴표 안(`'A + B'` 는 두 곡) → 해시태그 → 그날 셋리스트 곡명을 제목에서 단어로 찾기. 못 찾으면 그 회차의 「기타 직캠」.
+- 연도가 없는 일정 표는 `docs.json` 의 `year` 를 쓴다.
+- 셋리스트 표가 없거나 비어 있는 회차(예: 홍콩 11.22)는 「셋리스트 미등록」으로 두고 직캠 제목의 곡으로 모은다. 나무위키에 셋리스트가 올라오면 문서를 다시 저장해 빌드한다.
+- 공연 문서마다 세트리스트 소절이 카드로 바뀌고, 모든 투어를 모은 `콘서트` 페이지(`data/discography/docs/콘서트.json`)가 따로 생긴다. 그룹소개의 「공연 및 행사」 링크·공연 카드가 여기로 연결된다.
+- 새 투어: `docs.json` 에 같은 모양으로 한 줄 추가 → 문서 저장 → 위 3번.
+- 새 직캠은 매일 `videos.json` 에 들어오므로 `node build.js` 만 다시 돌리면 붙는다.
+- 테스트: `npm test` (`test/concerts.test.js`, 픽스처는 `test/fixtures/`).
+
 ## 파일 구성
 
 | 경로 | 설명 |
