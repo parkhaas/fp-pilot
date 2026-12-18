@@ -1,15 +1,16 @@
 {
-  "updatedAt": "2026-12-18T04:53:25Z",
+  "updatedAt": "2026-12-18T17:36:50Z",
   "generator": "youtube-api + yt-dlp(shorts)",
-  "total": 3408,
+  "total": 3418,
   "counts": {
-    "shorts": 1299,
+    "shorts": 1305,
+    "music_show": 585,
+    "k18_play": 7,
+    "fancam_fromis91": 817,
     "bangpan": 11,
     "unsorted": 13,
-    "fancam_fromis91": 816,
     "workdol": 44,
     "sp_corp": 5,
-    "k18_play": 6,
     "k18_work": 11,
     "sp_original": 21,
     "fancam_fan": 39,
@@ -19,7 +20,6 @@
     "plunen_idanjang": 88,
     "sp_hayoung": 4,
     "bangpan_s2": 8,
-    "music_show": 583,
     "kpan_ipdeok": 9,
     "bangpan_s1": 7,
     "sp_beauty": 8,
@@ -32,14 +32,6 @@
     "sp_jiwon": 5
   },
   "history": [
-    {
-      "timestamp": "2026-10-16T04:05:11Z",
-      "total": 1600,
-      "added": 1,
-      "delta": {
-        "bangpan": 1
-      }
-    },
     {
       "timestamp": "2026-10-16T06:43:44Z",
       "total": 1614,
@@ -924,6 +916,18 @@
       "total": 3408,
       "added": 2,
       "delta": {
+        "shorts": 2
+      }
+    },
+    {
+      "timestamp": "2026-12-18T17:36:50Z",
+      "total": 3418,
+      "added": 10,
+      "delta": {
+        "music_show": 2,
+        "bangpan": 4,
+        "k18_play": 1,
+        "fancam_fromis91": 1,
         "shorts": 2
       }
     }
