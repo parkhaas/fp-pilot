@@ -1,12 +1,174 @@
 {
   "videos": [
     {
+      "id": "yt:ShENq2FanKw",
+      "videoId": "ShENq2FanKw",
+      "title": "이나경 찍다가 욕부터 나옴 대체 사진이 어떻길래 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-19T04:44:51Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:-gAutD2AvLw",
+      "videoId": "-gAutD2AvLw",
+      "title": "반오십이 꿈이라는 백지헌 이정도면 긁는거아님 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-19T04:44:51Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:FKnDfrn2AwY",
+      "videoId": "FKnDfrn2AwY",
+      "title": "[얼빡직캠 4K] 프로미스나인 송하영 'Vitamin ME' (fromis_9 SONG HAYOUNG Facecam) @2026 가요대축제 261218",
+      "category": "music_show",
+      "channelTitle": "KBS Kpop",
+      "publishedAt": "2026-12-19T03:02:37Z",
+      "addedAt": "2026-12-19T04:43:32Z",
+      "members": [
+        "hayoung"
+      ],
+      "duration": "PT4M39S",
+      "source": "youtube"
+    },
+    {
+      "id": "yt:132t3s-D0i8",
+      "videoId": "132t3s-D0i8",
+      "title": "[얼빡직캠 4K] 프로미스나인 이나경 'Vitamin ME' (fromis_9 LEE NAGYUNG Facecam) @2026 가요대축제 261218",
+      "category": "music_show",
+      "channelTitle": "KBS Kpop",
+      "publishedAt": "2026-12-19T03:02:32Z",
+      "addedAt": "2026-12-19T04:43:32Z",
+      "members": [
+        "nagyung"
+      ],
+      "duration": "PT4M47S",
+      "source": "youtube"
+    },
+    {
+      "id": "yt:m_vyclRQ2ao",
+      "videoId": "m_vyclRQ2ao",
+      "title": "[얼빡직캠 4K] 프로미스나인 이채영 'Vitamin ME' (fromis_9 LEE CHAEYOUNG Facecam) @2026 가요대축제 261218",
+      "category": "music_show",
+      "channelTitle": "KBS Kpop",
+      "publishedAt": "2026-12-19T03:02:30Z",
+      "addedAt": "2026-12-19T04:43:32Z",
+      "members": [
+        "chaeyoung"
+      ],
+      "duration": "PT5M5S",
+      "source": "youtube"
+    },
+    {
+      "id": "yt:RVXwOXycGrA",
+      "videoId": "RVXwOXycGrA",
+      "title": "[K-Fancam] 프로미스나인 박지원 직캠 'Vitamin ME' (fromis_9 PARK JIWON Fancam) @2026가요대축제 261218",
+      "category": "music_show",
+      "channelTitle": "KBS Kpop",
+      "publishedAt": "2026-12-19T02:04:36Z",
+      "addedAt": "2026-12-19T04:43:32Z",
+      "members": [
+        "jiwon"
+      ],
+      "duration": "PT4M46S",
+      "source": "youtube"
+    },
+    {
+      "id": "yt:g-UUKCy59YY",
+      "videoId": "g-UUKCy59YY",
+      "title": "[K-Fancam] 프로미스나인 이나경 직캠 'Vitamin ME' (fromis_9 LEE NAGYUNG Fancam) @2026가요대축제 261218",
+      "category": "music_show",
+      "channelTitle": "KBS Kpop",
+      "publishedAt": "2026-12-19T02:04:34Z",
+      "addedAt": "2026-12-19T04:43:32Z",
+      "members": [
+        "nagyung"
+      ],
+      "duration": "PT4M46S",
+      "source": "youtube"
+    },
+    {
+      "id": "yt:BDgk602qhDw",
+      "videoId": "BDgk602qhDw",
+      "title": "[K-Fancam] 프로미스나인 송하영 직캠 'Vitamin ME' (fromis_9 SONG HAYOUNG Fancam) @2026가요대축제 261218",
+      "category": "music_show",
+      "channelTitle": "KBS Kpop",
+      "publishedAt": "2026-12-19T02:04:32Z",
+      "addedAt": "2026-12-19T04:43:32Z",
+      "members": [
+        "hayoung"
+      ],
+      "duration": "PT4M46S",
+      "source": "youtube"
+    },
+    {
+      "id": "yt:UFkf_P_dMPA",
+      "videoId": "UFkf_P_dMPA",
+      "title": "[K-Fancam] 프로미스나인 백지헌 직캠 'Vitamin ME' (fromis_9 BAEK JIHEON Fancam) @2026가요대축제 261218",
+      "category": "music_show",
+      "channelTitle": "KBS Kpop",
+      "publishedAt": "2026-12-19T02:04:18Z",
+      "addedAt": "2026-12-19T04:43:32Z",
+      "members": [
+        "jiheon"
+      ],
+      "duration": "PT4M45S",
+      "source": "youtube"
+    },
+    {
+      "id": "yt:4bi1JwX3LbQ",
+      "videoId": "4bi1JwX3LbQ",
+      "title": "[K-Fancam] 프로미스나인 이채영 직캠 'Vitamin ME' (fromis_9 LEE CHAEYOUNG Fancam) @2026가요대축제 261218",
+      "category": "music_show",
+      "channelTitle": "KBS Kpop",
+      "publishedAt": "2026-12-19T02:04:03Z",
+      "addedAt": "2026-12-19T04:43:32Z",
+      "members": [
+        "chaeyoung"
+      ],
+      "duration": "PT4M46S",
+      "source": "youtube"
+    },
+    {
+      "id": "yt:giShkxJfKWo",
+      "videoId": "giShkxJfKWo",
+      "title": "[K-Choreo 8K] 프로미스나인 직캠 'Vitamin ME' (fromis_9 Choreography) @가요대축제 261218",
+      "category": "music_show",
+      "channelTitle": "KBS Kpop",
+      "publishedAt": "2026-12-19T01:06:11Z",
+      "addedAt": "2026-12-19T04:43:32Z",
+      "members": [
+        "all"
+      ],
+      "duration": "PT4M46S",
+      "source": "youtube"
+    },
+    {
       "id": "yt:95l0EWih_80",
       "videoId": "95l0EWih_80",
       "title": "최애가 또 이채영 결국 팬 뺏으러 온 송하영 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-12-18T14:34:39Z",
       "addedAt": "2026-12-18T17:36:50Z",
       "members": [
         "chaeyoung",
@@ -24,7 +186,7 @@
       "title": "이채영 손버릇이 옮더니 결국 막내까지 당함 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-12-18T08:56:27Z",
       "addedAt": "2026-12-18T17:36:50Z",
       "members": [
         "chaeyoung",
