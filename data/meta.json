@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-19T04:44:51Z",
+  "updatedAt": "2026-12-19T16:51:44Z",
   "generator": "youtube-api + yt-dlp(shorts)",
-  "total": 3429,
+  "total": 3439,
   "counts": {
-    "shorts": 1307,
+    "shorts": 1314,
+    "fancam_fromis91": 820,
     "music_show": 594,
     "k18_play": 7,
-    "fancam_fromis91": 817,
     "bangpan": 11,
     "unsorted": 13,
     "workdol": 44,
@@ -32,15 +32,6 @@
     "sp_jiwon": 5
   },
   "history": [
-    {
-      "timestamp": "2026-10-16T16:26:26Z",
-      "total": 1618,
-      "added": 4,
-      "delta": {
-        "unsorted": 2,
-        "bangpan": 2
-      }
-    },
     {
       "timestamp": "2026-10-17T03:55:43Z",
       "total": 1619,
@@ -929,6 +920,16 @@
       "delta": {
         "music_show": 9,
         "shorts": 2
+      }
+    },
+    {
+      "timestamp": "2026-12-19T16:51:44Z",
+      "total": 3439,
+      "added": 10,
+      "delta": {
+        "fancam_fromis91": 3,
+        "bangpan": 4,
+        "shorts": 3
       }
     }
   ]
