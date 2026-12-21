@@ -1,55 +1,67 @@
 {
-  "updatedAt": "2026-12-20T17:07:00Z",
+  "updatedAt": "2026-12-21T04:59:39Z",
   "items": [
     {
       "kind": "channel",
       "channelId": "UC7FgXSb-D0byDjXKiMOlatQ",
       "channel": "도레미미",
-      "videoCount": 5,
+      "videoCount": 7,
       "sample": [
-        "방송도 잊은 채 험한말 내뱉는 이채영 #프로미스나인 #이채영 #송하영 #백지헌 #박지원 #이나경",
-        "연기가 늘었다고 생각하는 송하영 #프로미스나인 #이채영 #송하영 #백지헌 #박지원 #이나경",
-        "말 실수 하나로 웃음 터뜨린 맏언니 #프로미스나인 #이채영 #송하영 #백지헌 #박지원 #이나경"
+        "이채영이 증명한 JYP의 탁월한 안목 #프로미스나인 #이채영 #송하영 #백지헌 #박지원 #이나경",
+        "사람이 한결같지 못하고 이래도 되나? #프로미스나인 #이채영 #송하영 #백지헌 #박지원 #이나경",
+        "백지헌이 밝힌 논란이 된 허리멍 자극 #프로미스나인 #이채영 #송하영 #백지헌 #박지원 #이나경 #미스터"
       ],
       "url": "https://www.youtube.com/channel/UC7FgXSb-D0byDjXKiMOlatQ",
       "firstSeen": "2026-11-30T07:36:43Z"
     },
     {
       "kind": "channel",
-      "channelId": "UC632sdNJmcwB7lHOFdx8VOg",
-      "channel": "퓨리",
-      "videoCount": 4,
+      "channelId": "UCPf45aZQnEHn1J9C-HPlMSA",
+      "channel": "RARP",
+      "videoCount": 3,
       "sample": [
-        "2026 fromis_9 ASIA TOUR [TOMORROW GLOW.] IN SEOUL 송하영 8K 직캠 - Merry Go Round",
-        "2026 fromis_9 ASIA TOUR [TOMORROW GLOW.] IN SEOUL 송하영 8K 직캠 - Wonderland",
-        "2026 fromis_9 ASIA TOUR [TOMORROW GLOW.] IN SEOUL 송하영 8K 직캠 - Blue Heart"
+        "261218 프로미스나인 백지헌 &#39;Mister&#39; 직캠",
+        "261218 프로미스나인 백지헌 &#39;Mister&#39; 직캠",
+        "261218 프로미스나인 백지헌 &#39;Mister&#39; 직캠"
       ],
-      "url": "https://www.youtube.com/channel/UC632sdNJmcwB7lHOFdx8VOg",
-      "firstSeen": "2026-12-14T03:37:13Z"
+      "url": "https://www.youtube.com/channel/UCPf45aZQnEHn1J9C-HPlMSA",
+      "firstSeen": "2026-12-21T04:59:39Z"
     },
     {
       "kind": "channel",
-      "channelId": "UCUNiW5q9nfIvFbdzRhqICtQ",
-      "channel": "예능쉼터",
+      "channelId": "UCQj6dJ-k0ozYZfh-uplsM0g",
+      "channel": "별걸다주워오네",
       "videoCount": 2,
       "sample": [
-        "프로미스나인이 출근하면 생기는 일 TOP5",
-        "프로미스나인이 미미미누를 놀리는 법 TOP5"
+        "친언니한테 야라고 해도 이쁨받을 아이돌 #프로미스나인 #채영 #아이브 #장원영",
+        "윷놀이에 영어 금지 조항 넣고 신나하는 프로미스나인ㅋㅋ"
       ],
-      "url": "https://www.youtube.com/channel/UCUNiW5q9nfIvFbdzRhqICtQ",
-      "firstSeen": "2026-12-14T03:37:13Z"
+      "url": "https://www.youtube.com/channel/UCQj6dJ-k0ozYZfh-uplsM0g",
+      "firstSeen": "2026-12-21T04:59:39Z"
     },
     {
       "kind": "channel",
-      "channelId": "UCuDOtc4Tcy308t-WCIYpxaw",
-      "channel": "안녕플로!",
+      "channelId": "UChhBoHXkxveLBSBrQ6qA5_g",
+      "channel": "온글",
       "videoCount": 2,
       "sample": [
-        "초딩이랑 태권도 배틀뜨는 박지원 #fromis_9 #프로미스나인 #박지원 #이나경 #워크돌",
-        "송사원 노트북이 자주 바뀐 이유 #fromis_9 #프로미스나인 #송하영 #이채영 #이나경 #백지헌 #프나상사"
+        "그만 먹겠다던 박지원의 결말 #박지원 #프로미스나인 #메건",
+        "돈 앞에서 조용해진 박지원 #박지원 #프로미스나인 #메건"
       ],
-      "url": "https://www.youtube.com/channel/UCuDOtc4Tcy308t-WCIYpxaw",
-      "firstSeen": "2026-12-14T03:37:13Z"
+      "url": "https://www.youtube.com/channel/UChhBoHXkxveLBSBrQ6qA5_g",
+      "firstSeen": "2026-12-21T04:59:39Z"
+    },
+    {
+      "kind": "channel",
+      "channelId": "UC9qTTsSACsd7CFcxEBHJ-Uw",
+      "channel": "Fancam Bot",
+      "videoCount": 2,
+      "sample": [
+        "261218 프로미스나인 백지헌 &#39;미스터&#39; 직캠",
+        "261218 프로미스나인 백지헌 &#39;미스터&#39; 직캠"
+      ],
+      "url": "https://www.youtube.com/channel/UC9qTTsSACsd7CFcxEBHJ-Uw",
+      "firstSeen": "2026-12-21T04:59:39Z"
     }
   ]
 }
