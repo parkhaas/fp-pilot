@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-27T05:14:54Z",
+  "updatedAt": "2026-12-27T17:57:31Z",
   "generator": "youtube-api + yt-dlp(shorts)",
-  "total": 3507,
+  "total": 3510,
   "counts": {
-    "shorts": 1372,
+    "shorts": 1335,
     "fancam_fromis91": 821,
     "unsorted": 14,
     "workdol": 45,
@@ -21,7 +21,7 @@
     "sp_hayoung": 4,
     "bangpan_s2": 8,
     "kpan_ipdeok": 9,
-    "bangpan_s1": 7,
+    "bangpan_s1": 47,
     "sp_beauty": 8,
     "stage_fancam": 216,
     "special_stage": 12,
@@ -32,14 +32,6 @@
     "sp_jiwon": 5
   },
   "history": [
-    {
-      "timestamp": "2026-10-31T05:00:45Z",
-      "total": 1665,
-      "added": 2,
-      "delta": {
-        "unsorted": 2
-      }
-    },
     {
       "timestamp": "2026-10-31T17:06:51Z",
       "total": 1667,
@@ -931,6 +923,14 @@
     {
       "timestamp": "2026-12-27T05:14:54Z",
       "total": 3507,
+      "added": 3,
+      "delta": {
+        "shorts": 3
+      }
+    },
+    {
+      "timestamp": "2026-12-27T17:57:31Z",
+      "total": 3510,
       "added": 3,
       "delta": {
         "shorts": 3

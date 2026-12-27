@@ -1,12 +1,66 @@
 {
   "videos": [
     {
+      "id": "yt:bzgfVoFxkXs",
+      "videoId": "bzgfVoFxkXs",
+      "title": "박지원을 한방에 보내는 법을 알아버린 송하영 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-27T17:57:31Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:OPYQU-N5Brg",
+      "videoId": "OPYQU-N5Brg",
+      "title": "2세대 걸그룹 보고 자란 아이돌한테 멜빵을 입히면 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-27T17:57:31Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
+      "id": "yt:3PFADAU6oTE",
+      "videoId": "3PFADAU6oTE",
+      "title": "박지원이 뽑은 최악의 알바 근데 매주 바뀌는. #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
+      "category": "shorts",
+      "channelTitle": "",
+      "publishedAt": null,
+      "addedAt": "2026-12-27T17:57:31Z",
+      "members": [
+        "chaeyoung",
+        "hayoung",
+        "jiheon",
+        "jiwon",
+        "nagyung"
+      ],
+      "duration": null,
+      "source": "youtube"
+    },
+    {
       "id": "yt:WGQOQXK7ovY",
       "videoId": "WGQOQXK7ovY",
       "title": "이시안에게 절대 못 이기는 최약체 박지원 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-12-27T05:01:32Z",
       "addedAt": "2026-12-27T05:14:54Z",
       "members": [
         "chaeyoung",
@@ -24,7 +78,7 @@
       "title": "안절부절 불안형 이채영 이나경만 유독 침착했던 이유 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-12-27T01:35:33Z",
       "addedAt": "2026-12-27T05:14:54Z",
       "members": [
         "chaeyoung",
@@ -42,7 +96,7 @@
       "title": "싸우지 말랬더니 극T 이나경을 건드린 막내 #예능 #송하영 #프로미스나인 #박지원 #이채영 #이나경 #백지헌 #플로버",
       "category": "shorts",
       "channelTitle": "",
-      "publishedAt": null,
+      "publishedAt": "2026-12-26T22:00:27Z",
       "addedAt": "2026-12-27T05:14:54Z",
       "members": [
         "chaeyoung",
@@ -31057,74 +31111,81 @@
       "id": "yt:LsChBxBuX3s",
       "videoId": "LsChBxBuX3s",
       "title": "😭 \"살면서 언제 이런 걸 해보겠어요…\" 방판 완주 소감",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-29T04:00:08Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "all"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT36S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:sllTp0upUyI",
       "videoId": "sllTp0upUyI",
       "title": "하영·나경 감동시킨 롤링페이퍼의 충격적인 마지막 문장🤣",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-28T10:00:16Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
         "hayoung",
         "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT16S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:c3HCc--uvg0",
       "videoId": "c3HCc--uvg0",
       "title": "이제는 삼행시가 자동으로 나오는 하영·나경💛",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-28T08:00:03Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
         "hayoung",
         "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT21S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:dBcUhXVghLY",
       "videoId": "dBcUhXVghLY",
       "title": "\"작가야? 감독아?\" 하영이가 얼굴 빨개진 이유🤣",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-28T06:00:28Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "hayoung"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT26S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:S9ephjJXK30",
       "videoId": "S9ephjJXK30",
       "title": "🤣 제작진은 문전박대상, 하영·나경은 프리패스상",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-28T04:00:33Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
         "hayoung",
         "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT32S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:2F4xmrLSSSk",
@@ -31159,143 +31220,161 @@
       "id": "yt:gohUm5_d5Jo",
       "videoId": "gohUm5_d5Jo",
       "title": "결국 하영이가 폭발했다... \"넌 적이야? 팀이야?\"🔥",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-23T06:00:23Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "hayoung"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT36S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:XoUMvLEiwSM",
       "videoId": "XoUMvLEiwSM",
       "title": "프로미스나인 불량소녀들 등장😂 제작진 잡도리하는 하영·나경",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-23T04:00:28Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
         "hayoung",
         "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT37S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:2Q3oCdAX86E",
       "videoId": "2Q3oCdAX86E",
       "title": "올 여름 비타민은 프나🫶",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-22T10:00:15Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "all"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT7S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:gLbYTfmnJJk",
       "videoId": "gLbYTfmnJJk",
       "title": "덕질하려고 프로그램 만든 방판소녀들",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-22T08:00:16Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "all"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT37S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:JR0r6VV4KJ0",
       "videoId": "JR0r6VV4KJ0",
       "title": "하영 나경 네 컷 사진 가질 사람?📸💛",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-22T06:00:08Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
         "hayoung",
         "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT21S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:SGT3Pd5-LC8",
       "videoId": "SGT3Pd5-LC8",
       "title": "오늘 저녁은 분식 먹으면서 방판 보기🤍",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-22T04:00:14Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "all"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT30S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:_ZF2HtuygqQ",
       "videoId": "_ZF2HtuygqQ",
       "title": "꽤 뻔뻔한 송하영ㅋ",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-21T11:00:36Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "hayoung"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT19S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:1ub0G8NCsIU",
       "videoId": "1ub0G8NCsIU",
       "title": "이런 귀여운 설명이면 저희는 감사합니다..",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-21T09:00:35Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "all"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT23S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:cwj_4NRdXuA",
       "videoId": "cwj_4NRdXuA",
       "title": "Vitamin fromis_9🫰",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-21T07:00:12Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "all"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT20S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:wUJascVG3Ww",
       "videoId": "wUJascVG3Ww",
       "title": "저희.. 좀만 떨어져서 걸을까요?..",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-21T05:00:37Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "all"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT30S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:5Gv9FID2138",
@@ -31316,15 +31395,17 @@
       "id": "yt:dZdgRbQ_MZw",
       "videoId": "dZdgRbQ_MZw",
       "title": "🍖 방판 포기? \"시즌2는 먹방으로!\"",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-15T09:00:05Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "all"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT19S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:8Mz36osvZKE",
@@ -31344,59 +31425,65 @@
       "id": "yt:-LEhRO-X1DY",
       "videoId": "-LEhRO-X1DY",
       "title": "하영만 찍은 줄 알았는데… 나경도 신세계 찍었습니다ㅋㅋ",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-13T10:00:20Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
         "hayoung",
         "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT49S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:m_9ewNh8nCo",
       "videoId": "m_9ewNh8nCo",
       "title": "같은 팀 농락하기",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-09T09:00:03Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "all"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT36S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:kPXgZQHyYYU",
       "videoId": "kPXgZQHyYYU",
       "title": "대놓고 애교부리는 나꼬",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-09T07:00:13Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
+        "hayoung",
         "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT20S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:GfxePLOWel4",
       "videoId": "GfxePLOWel4",
       "title": "대배우 송하영 이나경",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-09T05:00:35Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
         "hayoung",
         "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT41S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:MVgW034LmcE",
@@ -31416,86 +31503,98 @@
       "id": "yt:IRAWTL2NiCM",
       "videoId": "IRAWTL2NiCM",
       "title": "나꼬 미모에 3초 만에 영업 성공✨",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-08T06:00:10Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
+        "hayoung",
         "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT39S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:G_0kv8EeFMo",
       "videoId": "G_0kv8EeFMo",
       "title": "광주 출신 하냥🐥 사투리 미션 받고 귀여움 폭발ㅋㅋㅋ",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-08T04:15:14Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
         "hayoung",
+        "nagyung",
         "seoyeon"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT50S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:YRg_C1Te6yA",
       "videoId": "YRg_C1Te6yA",
       "title": "이나경 플러팅 1열 직관하기",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-07T10:00:28Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
+        "hayoung",
         "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT33S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:xobzDza3Ugg",
       "videoId": "xobzDza3Ugg",
       "title": "지금 내가 보는 광경이 이게 맞아?",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-07T08:00:01Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "all"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT37S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:8YNn69Z0xrM",
       "videoId": "8YNn69Z0xrM",
       "title": "우리 이런 거까지 해야 해..?",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-07T06:00:24Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "all"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT47S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:D682JO-lsfk",
       "videoId": "D682JO-lsfk",
       "title": "방송하다가 찐텐 나온 송하영",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-07T04:00:07Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "hayoung"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT1M5S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:yKke2mAxBxQ",
@@ -31516,59 +31615,65 @@
       "id": "yt:TDs93kkEL1I",
       "videoId": "TDs93kkEL1I",
       "title": "프나 7월 컴백 챌린지, 직접 약속받은 순간😂",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-02T08:00:09Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "all"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT17S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:glPAJrT-Jcc",
       "videoId": "glPAJrT-Jcc",
       "title": "나꼬에게 2연속 패배한 하냥… 결국 구독자 모으기😂",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-02T06:00:27Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
         "hayoung",
         "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT45S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:r_bvGCq-c2I",
       "videoId": "r_bvGCq-c2I",
       "title": "로또 사려고 제작진 삥 뜯는(?) 불량 하냥&나꼬ㅋㅋ",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-02T04:00:33Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
         "hayoung",
         "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT35S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:07ZY-8DFJh0",
       "videoId": "07ZY-8DFJh0",
       "title": "불량 하냥",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-01T11:00:23Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "hayoung"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT46S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:HjGsnJ-BiIQ",
@@ -31588,73 +31693,82 @@
       "id": "yt:C9oeRbgIipM",
       "videoId": "C9oeRbgIipM",
       "title": "로션 못 발라서 방송에서 바르는 나꼬",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-07-01T07:16:35Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
+        "hayoung",
         "nagyung",
         "seoyeon"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT18S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:5HiABPndlRk",
       "videoId": "5HiABPndlRk",
       "title": "\"구독자가 없어요\" PD 한마디에 멘붕 온 하영&나경ㅋㅋㅋ 결국 구독 영업까지?🤣",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-06-30T10:00:19Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
         "hayoung",
         "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT39S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:6eKxsDcS51g",
       "videoId": "6eKxsDcS51g",
       "title": "이렇게 하는 거 맞아요..?",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-06-30T08:00:35Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "all"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT52S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:r0kmJcFtN90",
       "videoId": "r0kmJcFtN90",
       "title": "이 분들 제 앞에서 왜 이러세요? 😂",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-06-30T06:00:28Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "all"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT30S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:6pUaOEirDms",
       "videoId": "6pUaOEirDms",
       "title": "나꼬야 그런거 시키디마...",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-06-30T04:00:19Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
+        "hayoung",
         "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT43S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:uWYzrwtggAA",
@@ -31703,58 +31817,65 @@
       "id": "yt:yLKmx_mUjCc",
       "videoId": "yLKmx_mUjCc",
       "title": "송하영 쎈 척 금지.",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-06-26T12:00:22Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "hayoung"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT20S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:YeIHlI13exE",
       "videoId": "YeIHlI13exE",
       "title": "8년 차 아이돌도 이런 축하는 당황스러워..",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-06-26T10:01:58Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "all"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT45S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:jbY3ZQbCEis",
       "videoId": "jbY3ZQbCEis",
       "title": "[미방분] 방판보다 빙수가 더 중요했던 두 사람🍧",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-06-25T08:00:02Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
-        "all"
+        "hayoung",
+        "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT29S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:prap6zVjwY8",
       "videoId": "prap6zVjwY8",
       "title": "혼자선 안 되겠다… 결국 하냥이 찾으러 간 나꼬😂",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-06-25T06:00:03Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
         "hayoung",
         "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT35S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:PO-NiPIXiLs",
@@ -31774,15 +31895,17 @@
       "id": "yt:pfkoV8SFoDo",
       "videoId": "pfkoV8SFoDo",
       "title": "좋아하기엔 너무 일렀던 나꼬",
-      "category": "shorts",
-      "channelTitle": "",
+      "category": "bangpan_s1",
+      "channelTitle": "방판소녀들",
       "publishedAt": "2026-06-24T09:24:32Z",
       "addedAt": "2026-09-21T01:46:03Z",
       "members": [
+        "hayoung",
         "nagyung"
       ],
-      "duration": null,
-      "source": "youtube"
+      "duration": "PT18S",
+      "source": "youtube",
+      "short": true
     },
     {
       "id": "yt:u1Dl2etdE4I",
