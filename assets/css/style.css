@@ -2035,3 +2035,204 @@ ol.dg-setlist li.is-song .dg-setlist-t::before { content: counter(song, decimal-
     }
   }
 }
+
+
+/* ============================================================
+   연속 재생 — 영상 | 재생 목록 2단 팝업 (모바일은 목록이 영상 아래), 그리드 헤더 재생 버튼
+   ============================================================ */
+.modal-main { min-width: 0; }
+
+/* 이전 / 위치 / 다음 */
+.modal-ctrl {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.mc-btn {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s var(--ease-out);
+}
+.mc-btn svg { width: 16px; height: 16px; }
+.mc-btn:hover:not(:disabled) { border-color: var(--brand); color: var(--brand-strong); background: var(--brand-weak); }
+.mc-btn:active:not(:disabled) { transform: scale(0.94); }
+.mc-btn:focus-visible { outline: none; box-shadow: var(--ring); }
+.mc-btn:disabled { opacity: 0.35; cursor: default; }
+.mc-pos {
+  min-width: 64px;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-2);
+}
+
+/* 재생 목록 */
+.modal-side {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+.ms-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 16px 10px;
+  font-size: 0.86rem;
+}
+.ms-yt {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  color: var(--text-2);
+  font-size: 0.74rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.ms-yt svg { width: 14px; height: 14px; }
+.ms-yt:hover { background: var(--surface-2); color: var(--brand-strong); }
+.ms-list {
+  position: relative; /* 현재 항목 위치 계산(offsetTop) 기준 */
+  margin: 0;
+  padding: 0 8px 10px;
+  list-style: none;
+  max-height: 46dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.ms-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 22px 96px minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 7px 8px;
+  border: none;
+  border-radius: var(--radius);
+  background: none;
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+.ms-item:hover { background: var(--surface-2); }
+.ms-item:focus-visible { outline: none; box-shadow: inset var(--ring); }
+.ms-item[aria-current="true"] { background: var(--brand-weak); }
+.ms-item[aria-current="true"]::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 12px;
+  bottom: 12px;
+  width: 3px;
+  border-radius: 3px;
+  background: var(--brand-strong);
+}
+.ms-no {
+  font-size: 0.72rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-3);
+  text-align: center;
+}
+.ms-item[aria-current="true"] .ms-no { color: var(--brand-strong); }
+.ms-thumb {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--surface-2);
+}
+.ms-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ms-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.ms-title {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.ms-item[aria-current="true"] .ms-title { color: var(--brand-strong); }
+.ms-meta {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 0.7rem;
+  color: var(--text-3);
+}
+
+/* 한 편만 있는 목록: 목록·이전/다음 숨김 */
+.modal-panel.is-single .modal-side,
+.modal-panel.is-single .modal-ctrl { display: none; }
+
+/* PC: 영상 | 목록. 목록 높이는 왼쪽(영상+정보) 높이에 맞추고 목록만 스크롤 */
+@media (min-width: 900px) {
+  .modal-panel:not(.is-single) {
+    width: min(1280px, 100%);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    overflow: hidden;
+  }
+  .modal-panel:not(.is-single) .modal-main { overflow-y: auto; max-height: calc(100dvh - 24px); }
+  .modal-panel:not(.is-single) .modal-side { border-top: none; border-left: 1px solid var(--border); }
+  /* 목록 내용이 행 높이를 키우지 않게(contain: size) 하고 남는 높이를 채운다 */
+  .modal-panel:not(.is-single) .ms-list { flex: 1; max-height: none; contain: size; }
+  .modal-panel:not(.is-single) > .modal-close { right: calc(360px + 10px); }
+}
+
+/* 그리드 헤더: 전체 재생 (YouTube에서 열기는 팝업 재생 목록 위에만 둔다) */
+.play-actions { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.head-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 13px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text-2);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s var(--ease-out);
+}
+.head-btn svg { width: 15px; height: 15px; }
+.head-btn:hover { border-color: var(--brand); color: var(--brand-strong); }
+.head-btn:active { transform: scale(0.97); }
+.head-btn:focus-visible { outline: none; box-shadow: var(--ring); }
+.head-btn.primary { border-color: var(--brand); background: var(--brand); color: #fff; }
+.head-btn.primary svg { fill: currentColor; }
+.head-btn.primary:hover { background: var(--brand-strong); border-color: var(--brand-strong); color: #fff; }
+.mc-note { margin-left: 4px; font-size: 0.72rem; color: var(--text-3); }
+.mc-note[hidden] { display: none; }
+/* 플레이어 API 불러오는 동안 */
+.mp-loading { width: 100%; height: 100%; display: grid; place-items: center; }
+.mp-loading::after {
+  content: "";
+  width: 34px;
+  height: 34px;
+  border: 3px solid rgba(255, 255, 255, 0.18);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: mp-spin 0.8s linear infinite;
+}
+@keyframes mp-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .mp-loading::after { animation-duration: 2.4s; } }

@@ -24,6 +24,7 @@
     sort: "newest", // 기본 정렬: 최신 발행순
     includeShorts: false, // 전체보기에서 Shorts 포함 여부 (기본 꺼짐, URL: shorts=1 이면 포함)
     q: "",
+    playList: [], // 현재 그리드 목록(정렬·필터 적용) — 카드 클릭·전체 재생의 재생 순서
     limit: CFG.pageSize,
   };
 
@@ -47,6 +48,13 @@
     modalSub: document.getElementById("modalSub"),
     modalBadges: document.getElementById("modalBadges"),
     modalYtLink: document.getElementById("modalYtLink"),
+    modalPanel: document.querySelector("#videoModal .modal-panel"),
+    modalQueue: document.getElementById("modalQueue"),
+    modalPrev: document.getElementById("modalPrev"),
+    modalNext: document.getElementById("modalNext"),
+    modalPos: document.getElementById("modalPos"),
+    modalYtList: document.getElementById("modalYtList"),
+    modalNote: document.getElementById("modalNote"),
     pv: document.getElementById("photoViewer"),
     pvImg: document.getElementById("pvImg"),
     pvTitle: document.getElementById("pvTitle"),
@@ -914,6 +922,11 @@
     head.innerHTML =
       heading +
       `<span class="grid-count">${list.length.toLocaleString("ko")}개</span>` +
+      (list.length
+        ? `<span class="play-actions">` +
+          `<button type="button" class="head-btn primary" id="playAllBtn"><i data-lucide="play"></i><span>전체 재생</span></button>` +
+          `</span>`
+        : "") +
       (isAllView()
         ? `<label class="toggle"><input type="checkbox" id="shortsToggle"${state.includeShorts ? " checked" : ""} />` +
           `<span class="toggle-track" aria-hidden="true"></span><span>Shorts 포함</span></label>`
@@ -928,6 +941,8 @@
         </select>
       </label>`;
     head.querySelector("#sortSelect").value = state.sort;
+    const playAll = head.querySelector("#playAllBtn");
+    if (playAll) playAll.addEventListener("click", () => playList(state.playList, 0));
     el.content.appendChild(head);
 
     if (!list.length) {
@@ -937,7 +952,8 @@
 
     const grid = document.createElement("div");
     grid.className = "grid";
-    list.slice(0, state.limit).forEach((v) => grid.appendChild(card(v)));
+    state.playList = list;
+    list.slice(0, state.limit).forEach((v, i) => grid.appendChild(card(v, i)));
     el.content.appendChild(grid);
 
     // 무한 스크롤: 바닥 센티널이 화면 근처에 오면 다음 묶음을 이어 붙인다
@@ -950,7 +966,7 @@
         (entries) => {
           if (!entries.some((e) => e.isIntersecting)) return;
           const next = list.slice(state.limit, state.limit + CFG.pageSize);
-          next.forEach((v) => grid.appendChild(card(v)));
+          next.forEach((v, i) => grid.appendChild(card(v, state.limit + i)));
           state.limit += next.length;
           if (state.limit >= list.length) {
             stopScrollObs();
@@ -976,7 +992,7 @@
   const PLAY_SVG =
     '<svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
 
-  function card(v) {
+  function card(v, idx) {
     const a = document.createElement("article");
     a.className = "card";
     a.tabIndex = 0;
@@ -1004,7 +1020,8 @@
         ${badges ? `<div class="card-badges">${badges}</div>` : ""}
       </div>`;
 
-    const open = () => openModal(v);
+    // 이 카드부터 현재 목록 끝까지 이어서 재생
+    const open = () => playList(state.playList, idx);
     a.addEventListener("click", open);
     a.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
@@ -1452,14 +1469,163 @@
 
   let lastFocus = null;
 
-  function openModal(v) {
-    lastFocus = document.activeElement;
+  /* 연속 재생: 플레이어(YT.Player)는 한 번만 만들고 loadVideoById 로 영상만 바꾼다.
+     iframe 을 새로 만들지 않으므로 YouTube 전체화면 중에도 다음 영상으로 넘어가며 전체화면이 유지된다. */
+  const pl = {
+    queue: null, // FFPlaylist.createQueue(...)
+    player: null, // YT.Player
+    ready: false,
+    pendingId: null, // 플레이어 준비 전에 바뀐 영상
+    creating: false,
+    fallback: false, // IFrame API 를 못 불러오면 단일 iframe 으로 재생
+    session: 0, // 모달을 닫으면 증가 → 닫힌 뒤 늦게 끝난 API 로드를 무시
+  };
+  let ytApi = null;
+
+  function loadYtApi() {
+    if (ytApi) return ytApi;
+    ytApi = new Promise((resolve) => {
+      if (window.YT && window.YT.Player) return resolve(window.YT);
+      const timer = setTimeout(() => resolve(null), 8000);
+      const prev = window.onYouTubeIframeAPIReady;
+      window.onYouTubeIframeAPIReady = () => {
+        clearTimeout(timer);
+        if (typeof prev === "function") prev();
+        resolve(window.YT);
+      };
+      const s = document.createElement("script");
+      s.src = "https://www.youtube.com/iframe_api";
+      s.onerror = () => {
+        clearTimeout(timer);
+        resolve(null);
+      };
+      document.head.appendChild(s);
+    }); // 실패(null)도 캐시: 한 번 막히면 이 페이지에선 바로 단일 iframe 으로 재생해 매번 8초씩 기다리지 않는다
+    return ytApi;
+  }
+
+  function playList(list, start) {
+    if (!list || !list.length) return;
+    const wasOpen = modalOpen();
+    if (!wasOpen) lastFocus = document.activeElement;
+    pl.queue = window.FFPlaylist.createQueue(list, start);
+    renderQueue();
+    el.modal.hidden = false;
+    document.body.style.overflow = "hidden";
+    paintIcons();
+    if (!wasOpen) el.modal.querySelector("[data-close]").focus();
+    playCurrent();
+  }
+
+  function fallbackIframe(v) {
+    el.modalNote.hidden = false; // 단일 iframe 은 종료를 알 수 없어 자동 다음 재생이 안 된다
     el.modalPlayer.innerHTML = `
       <iframe
-        src="https://www.youtube-nocookie.com/embed/${v.videoId}?autoplay=1&rel=0"
+        src="https://www.youtube-nocookie.com/embed/${v.videoId}?autoplay=1&rel=0&cc_load_policy=0"
         title="${escapeHtml(v.title)}"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
         allowfullscreen></iframe>`;
+  }
+
+  async function playCurrent() {
+    const v = pl.queue.current();
+    showCurrent();
+    if (pl.player) {
+      if (pl.ready) pl.player.loadVideoById(v.videoId);
+      else pl.pendingId = v.videoId;
+      return;
+    }
+    if (pl.fallback) return fallbackIframe(v);
+    if (pl.creating) return; // 생성이 끝나면 그 시점의 현재 영상으로 시작한다
+    pl.creating = true;
+    el.modalPlayer.innerHTML = '<div class="mp-loading" role="status" aria-label="플레이어 불러오는 중"></div>';
+    const session = pl.session;
+    const YT = await loadYtApi();
+    pl.creating = false;
+    if (session !== pl.session || !pl.queue) return; // 그새 모달을 닫음
+    const cur = pl.queue.current();
+    if (!YT) {
+      pl.fallback = true;
+      return fallbackIframe(cur);
+    }
+    const mount = document.createElement("div");
+    el.modalPlayer.innerHTML = "";
+    el.modalPlayer.appendChild(mount);
+    pl.player = new YT.Player(mount, {
+      host: "https://www.youtube-nocookie.com",
+      videoId: cur.videoId,
+      playerVars: { autoplay: 1, rel: 0, playsinline: 1, cc_load_policy: 0 },
+      events: {
+        onReady: (e) => {
+          pl.ready = true;
+          if (pl.pendingId && pl.pendingId !== cur.videoId) e.target.loadVideoById(pl.pendingId);
+          else e.target.playVideo();
+          pl.pendingId = null;
+        },
+        onStateChange: (e) => {
+          if (e.data === YT.PlayerState.PLAYING) captionsOffOnce(e.target);
+          if (e.data === YT.PlayerState.ENDED && isCurrentEvent(e)) advance();
+        },
+        // 2/5/100/101/150: 잘못된 id·재생 불가·삭제·퍼가기 금지 → 다음 영상으로 건너뛴다
+        onError: (e) => {
+          if (isCurrentEvent(e)) advance();
+        },
+      },
+    });
+  }
+
+  // 자막 기본 끔: 영상마다 처음 재생될 때 한 번만 자막 모듈을 내린다.
+  // (같은 영상에서 사용자가 CC 버튼으로 다시 켜면 그대로 둔다)
+  let captionsOffFor = "";
+  function captionsOffOnce(player) {
+    let id = "";
+    try {
+      id = (player.getVideoData() || {}).video_id || "";
+      if (!id || id === captionsOffFor) return;
+      captionsOffFor = id;
+      player.unloadModule("captions");
+      player.unloadModule("cc"); // 구형 플래시 시절 모듈 이름 — 없으면 무시된다
+    } catch (_) {}
+  }
+
+  // 사용자가 다음으로 넘긴 직후 이전 영상의 늦은 ENDED/오류가 도착하면 무시한다 (좋은 영상을 건너뛰지 않게)
+  function isCurrentEvent(e) {
+    let id = "";
+    try {
+      id = (e.target.getVideoData() || {}).video_id || "";
+    } catch (_) {}
+    return !id || !pl.queue || id === pl.queue.current().videoId; // id 를 못 읽으면(오류 직후 등) 현재 영상으로 본다
+  }
+
+  function advance() {
+    if (!pl.queue) return;
+    if (pl.queue.next()) playCurrent();
+    else showCurrent(); // 마지막 영상: 정지
+  }
+
+  function stepQueue(d) {
+    if (!pl.queue) return;
+    if (d < 0 ? pl.queue.prev() : pl.queue.next()) playCurrent();
+  }
+
+  function renderQueue() {
+    const q = pl.queue;
+    el.modalPanel.classList.toggle("is-single", q.length < 2);
+    el.modalQueue.innerHTML = q.items
+      .map(
+        (v, i) => `<li><button type="button" class="ms-item" data-qi="${i}">
+          <span class="ms-no">${i + 1}</span>
+          <span class="ms-thumb"><img loading="lazy" src="${escapeHtml(thumbUrl(v))}" alt="" /></span>
+          <span class="ms-text"><span class="ms-title">${escapeHtml(v.title)}</span>
+          <span class="ms-meta">${escapeHtml(v.channelTitle || catLabel(v.category) || "")}</span></span>
+        </button></li>`
+      )
+      .join("");
+  }
+
+  function showCurrent() {
+    const q = pl.queue;
+    const v = q.current();
     el.modalTitle.textContent = v.title;
     el.modalSub.textContent = [catLabel(v.category), v.channelTitle, fmtDate(v.publishedAt)]
       .filter(Boolean)
@@ -1469,16 +1635,38 @@
       .map((m) => `<span class="badge">${escapeHtml(memberName(m))}</span>`)
       .join("");
     el.modalYtLink.href = `https://www.youtube.com/watch?v=${v.videoId}`;
+    el.modalYtList.href = window.FFPlaylist.ytPlaylistUrl(q.items, q.index);
+    el.modalPos.textContent = `${q.index + 1} / ${q.length.toLocaleString("ko")}`;
+    el.modalPrev.disabled = !q.hasPrev();
+    el.modalNext.disabled = !q.hasNext();
 
-    el.modal.hidden = false;
-    document.body.style.overflow = "hidden";
-    paintIcons();
-    el.modal.querySelector("[data-close]").focus();
+    const old = el.modalQueue.querySelector('[aria-current="true"]');
+    if (old) old.removeAttribute("aria-current");
+    const cur = el.modalQueue.querySelector(`[data-qi="${q.index}"]`);
+    if (cur) {
+      cur.setAttribute("aria-current", "true");
+      // 목록 안에서만 스크롤 (scrollIntoView 는 모바일에서 패널까지 움직인다)
+      const box = el.modalQueue;
+      const top = cur.offsetTop;
+      if (top < box.scrollTop || top + cur.offsetHeight > box.scrollTop + box.clientHeight) {
+        box.scrollTop = top - (box.clientHeight - cur.offsetHeight) / 2;
+      }
+    }
   }
 
   function closeModal() {
+    pl.session++;
+    if (pl.player) {
+      try {
+        pl.player.destroy();
+      } catch (_) {}
+    }
+    Object.assign(pl, { queue: null, player: null, ready: false, pendingId: null, creating: false, fallback: false });
     el.modal.hidden = true;
     el.modalPlayer.innerHTML = "";
+    el.modalQueue.innerHTML = "";
+    el.modalNote.hidden = true;
+    captionsOffFor = ""; // 다시 열면 새 플레이어라 자막을 다시 꺼야 한다
     document.body.style.overflow = "";
     if (lastFocus) lastFocus.focus();
   }
@@ -1625,7 +1813,11 @@
     el.drawerBackdrop.addEventListener("click", closeDrawer);
 
     el.modal.addEventListener("click", (e) => {
-      if (e.target.closest("[data-close]")) closeModal();
+      if (e.target.closest("[data-close]")) return closeModal();
+      if (e.target.closest("#modalPrev")) return stepQueue(-1);
+      if (e.target.closest("#modalNext")) return stepQueue(1);
+      const item = e.target.closest("[data-qi]");
+      if (item && pl.queue && pl.queue.goTo(Number(item.dataset.qi))) playCurrent();
     });
     document.addEventListener("keydown", (e) => {
       // 풀다운이 열려 있으면 ↑/↓ 로 항목 이동

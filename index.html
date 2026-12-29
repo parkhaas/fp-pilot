@@ -109,15 +109,32 @@
     <div class="modal-backdrop" data-close></div>
     <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <button class="modal-close" data-close aria-label="닫기"><i data-lucide="x"></i></button>
-      <div class="modal-player" id="modalPlayer"></div>
-      <div class="modal-info">
-        <h2 id="modalTitle"></h2>
-        <p class="modal-sub" id="modalSub"></p>
-        <div class="modal-badges" id="modalBadges"></div>
-        <a class="modal-yt" id="modalYtLink" target="_blank" rel="noopener noreferrer">
-          YouTube에서 보기 <i data-lucide="external-link"></i>
-        </a>
+      <div class="modal-main">
+        <div class="modal-player" id="modalPlayer"></div>
+        <div class="modal-info">
+          <div class="modal-ctrl" id="modalCtrl">
+            <button type="button" class="mc-btn" id="modalPrev" aria-label="이전 영상"><i data-lucide="skip-back"></i></button>
+            <span class="mc-pos" id="modalPos"></span>
+            <button type="button" class="mc-btn" id="modalNext" aria-label="다음 영상"><i data-lucide="skip-forward"></i></button>
+            <span class="mc-note" id="modalNote" hidden>자동 다음 재생을 쓸 수 없어요 · 다음 버튼으로 넘겨 주세요</span>
+          </div>
+          <h2 id="modalTitle"></h2>
+          <p class="modal-sub" id="modalSub"></p>
+          <div class="modal-badges" id="modalBadges"></div>
+          <a class="modal-yt" id="modalYtLink" target="_blank" rel="noopener noreferrer">
+            YouTube에서 보기 <i data-lucide="external-link"></i>
+          </a>
+        </div>
       </div>
+      <aside class="modal-side" id="modalSide" aria-label="재생 목록">
+        <div class="ms-head">
+          <strong>재생 목록</strong>
+          <a class="ms-yt" id="modalYtList" target="_blank" rel="noopener noreferrer" title="지금 영상부터 최대 50개를 YouTube 재생목록으로 엽니다">
+            <i data-lucide="list-video"></i> YouTube에서 열기
+          </a>
+        </div>
+        <ol class="ms-list nice-scroll" id="modalQueue"></ol>
+      </aside>
     </div>
   </div>
 
@@ -150,6 +167,7 @@
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
   <script src="assets/js/config.js"></script>
   <script src="assets/js/discography.js"></script>
+  <script src="assets/js/playlist.js"></script>
   <script src="assets/js/app.js"></script>
   <script>
     document.write('<script src="assets/js/' + (document.documentElement.classList.contains("fx-max") ? "motion-max" : "motion") + '.js"><\/script>');
