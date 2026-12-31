@@ -1,11 +1,13 @@
 {
-  "updatedAt": "2026-12-31T05:51:57Z",
+  "updatedAt": "2026-12-31T19:43:56Z",
   "generator": "youtube-api + yt-dlp(shorts)",
-  "total": 3534,
+  "total": 3540,
   "counts": {
-    "shorts": 1397,
+    "shorts": 1400,
+    "bangpan": 13,
+    "special_stage": 13,
+    "plunen_idanjang": 89,
     "workdol": 46,
-    "bangpan": 12,
     "fancam_fromis91": 821,
     "unsorted": 14,
     "k18_play": 8,
@@ -17,14 +19,12 @@
     "sp_vlog": 10,
     "sp_game": 4,
     "sp_survive": 8,
-    "plunen_idanjang": 88,
     "sp_hayoung": 4,
     "bangpan_s2": 8,
     "kpan_ipdeok": 9,
     "bangpan_s1": 7,
     "sp_beauty": 8,
     "stage_fancam": 216,
-    "special_stage": 12,
     "pulmuone_ei2": 28,
     "musinsa_seongsugi": 21,
     "sp_ch9": 128,
@@ -32,15 +32,6 @@
     "sp_jiwon": 5
   },
   "history": [
-    {
-      "timestamp": "2026-11-04T19:38:44Z",
-      "total": 2192,
-      "added": 4,
-      "delta": {
-        "k18_play": 1,
-        "shorts": 3
-      }
-    },
     {
       "timestamp": "2026-11-05T06:07:47Z",
       "total": 2195,
@@ -937,6 +928,18 @@
       "delta": {
         "k18_play": 1,
         "shorts": 1
+      }
+    },
+    {
+      "timestamp": "2026-12-31T19:43:56Z",
+      "total": 3540,
+      "added": 6,
+      "delta": {
+        "bangpan": 1,
+        "special_stage": 1,
+        "k18_play": 1,
+        "plunen_idanjang": 1,
+        "shorts": 2
       }
     }
   ]
